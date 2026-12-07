@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CKY — The Ship of Theseus</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">Outcome: Continued Without Core Member</p>
+      <h1>CKY</h1>
+      <p class="subtitle">Kept recording and touring under the band name after losing core songwriter Deron Miller.</p>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="him.html">HIM</a></li>
+          <li><a href="cky.html" aria-current="page">CKY</a></li>
+          <li><a href="cob.html">Children of Bodom</a></li>
+          <li><a href="pantera.html">Pantera</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="band-main">
+    <section class="turning-point" aria-labelledby="turning-point-heading">
+      <div class="cover-toggle-box">
+        <img id="album-toggle-img" src="covers/cky1.jpg" alt="CKY earlier era album cover">
+        <button type="button" id="toggle-cover-btn" data-first="covers/cky1.jpg" data-first-alt="CKY earlier era album cover" data-last="covers/cky2.jpg" data-last-alt="CKY later era album cover">
+          Switch First / Later Cover
+        </button>
+      </div>
+
+      <div class="band-summary">
+        <h2 id="turning-point-heading">The Turning Point</h2>
+        <p>Orginially named <em>Camp Kill Yourself</em> CKY was formed in 1998 in West Chester, Pennsylvania. The band skyrocketed to fame due in large part to the band's music being featured in video produced and directed by drummer Jess Margera's younger brother, Bam Margera. Being featured in skate videos, the TV Show <em>Jackass</em>, and other video games, the band became synonymous with all things punk and skateboarding. The band rleased 4 studio albums with their core line up from 1999-2009. After tension with guitarist Chad I Ginsburg, founding member Deron Miller left the band in 2011. Unlike bands that retire their name after a lineup fracture, CKY continued releasing music and touring after Miller's exit, testing how much of a band's identity survives when a central songwriting voice leaves. The bands latest realse <em>The Phoenix</em> was released in 2017.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">CKY Archive</h2>
+      <div class="band-gallery">
+        <figure><img src="cky/cky1.jpg" alt="CKY archive image 1"><figcaption>Archive 1</figcaption></figure>
+        <figure><img src="cky/cky2.jpg" alt="CKY archive image 2"><figcaption>Archive 2</figcaption></figure>
+        <figure><img src="cky/cky3.jpg" alt="CKY archive image 3"><figcaption>Archive 3</figcaption></figure>
+        <figure><img src="cky/cky4.jpg" alt="CKY archive image 4"><figcaption>Archive 4</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="video-section" aria-labelledby="video-heading">
+      <h2 id="video-heading">Featured Video</h2>
+      <div class="video-container">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/36f_hQMwitI?si=7IsUn2bLWLSMVrIM"
+          title="CKY video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">Back to the Band Index</a></p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("toggle-cover-btn");
+    const toggleImg = document.getElementById("album-toggle-img");
+    let showingLast = false;
+
+    if (toggleBtn && toggleImg) {
+      toggleBtn.addEventListener("click", () => {
+        showingLast = !showingLast;
+        toggleImg.src = showingLast ? toggleBtn.dataset.last : toggleBtn.dataset.first;
+        toggleImg.alt = showingLast ? toggleBtn.dataset.lastAlt : toggleBtn.dataset.firstAlt;
+      });
+    }
+  </script>
+</body>
+</html>

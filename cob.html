@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Children of Bodom — The Ship of Theseus</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">Outcome: Ended &amp; Successor Project</p>
+      <h1>Children of Bodom</h1>
+      <p class="subtitle">Concluded after their 2019 farewell show, followed by Bodom After Midnight and separate projects.</p>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="him.html">HIM</a></li>
+          <li><a href="cky.html">CKY</a></li>
+          <li><a href="cob.html" aria-current="page">Children of Bodom</a></li>
+          <li><a href="pantera.html">Pantera</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="band-main">
+    <section class="turning-point" aria-labelledby="turning-point-heading">
+      <div class="cover-toggle-box">
+        <img id="album-toggle-img" src="covers/cob1.jpg" alt="Children of Bodom earlier era album cover">
+        <button type="button" id="toggle-cover-btn" data-first="covers/cob1.jpg" data-first-alt="Children of Bodom earlier era album cover" data-last="covers/cob2.jpg" data-last-alt="Children of Bodom later era album cover">
+          Switch First / Later Cover
+        </button>
+      </div>
+
+      <div class="band-summary">
+        <h2 id="turning-point-heading">The Turning Point</h2>
+        <p>Children of Bodom was formed in 1993 in Espoo, Finland. The band was originally named <em>Inearthed</em>. Inspired by the 1960 Lake Bodom murders in Finland, the band changed their name in 1997. The band released 10 studio albums over the course of 22 years. Children of Bodom released their final studio album <em>Hexed</em> and played their farewell concert in December 2019 before disbanding. Frontman Alexi Laiho formed Bodom After Midnight prior to his passing in 2020, while the surviving members retired the Children of Bodom name rather than continuing without him. In 2026 after the surviving members of the band launched a tribute run of shows the band named Samy Elbanna as the replacement for legendary guitarist and front man Alexi Laiho.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Children of Bodom Archive</h2>
+      <div class="band-gallery">
+        <figure><img src="cob/cob1.jpeg" alt="Children of Bodom archive image 1"><figcaption>Archive 1</figcaption></figure>
+        <figure><img src="cob/cob2.webp" alt="Children of Bodom archive image 2"><figcaption>Archive 2</figcaption></figure>
+        <figure><img src="cob/cob3.jpg" alt="Children of Bodom archive image 3"><figcaption>Archive 3</figcaption></figure>
+        <figure><img src="cob/cob4.jpg" alt="Children of Bodom archive image 4"><figcaption>Archive 4</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="video-section" aria-labelledby="video-heading">
+      <h2 id="video-heading">Featured Video</h2>
+      <div class="video-container">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/aNJXS9X0yY0?si=La7cPSamGqsASPpI"
+          title="Children of Bodom video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">Back to the Band Index</a></p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("toggle-cover-btn");
+    const toggleImg = document.getElementById("album-toggle-img");
+    let showingLast = false;
+
+    if (toggleBtn && toggleImg) {
+      toggleBtn.addEventListener("click", () => {
+        showingLast = !showingLast;
+        toggleImg.src = showingLast ? toggleBtn.dataset.last : toggleBtn.dataset.first;
+        toggleImg.alt = showingLast ? toggleBtn.dataset.lastAlt : toggleBtn.dataset.firstAlt;
+      });
+    }
+  </script>
+</body>
+</html>
